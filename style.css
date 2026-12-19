@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Outfit", sans-serif;
+}
+
+:root{
+    --background-color: #11131B;
+    --button-color: #453643;
+}
+
+.hero{
+    background-image: url("screenshot.png");
+    background-position-y: -250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+.hero p{
+    text-align: center;
+    color: white;
+    font-size: 15vmin;
+    background-color: #000000AA;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+a.branch_button{
+    padding: 1.5rem;
+    margin: 2rem;
+    color: white;
+    background-color: var(--button-color);
+
+    width: 100%;
+
+    transition: .1s;
+    text-decoration: none;
+}
+
+a.branch_button:hover{
+    scale: 1.05;
+    transform: translateY(-5px);
+}
+
+#main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#branch-container{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-size: 2rem;
+
+    width: 65%;
+}
